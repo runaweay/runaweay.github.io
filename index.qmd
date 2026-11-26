@@ -1,28 +1,173 @@
 ---
-title: "Mariana Moreno"
-image:  img/me.jpg
-toc: false
-about: 
-  template: jolla
-  image-shape: round
-  image-width: 17em
-  links:
-    - text: LinkedIn
-      href: https://www.linkedin.com/in/sara-acevedo-a5a869295/
-    - text: GitHub
-      href: https://github.com/Saryace
-    - text: Email
-      href: mailto:mdsmoreno@estudiante.uc.cl
-    - text: ORCID
-      href: https://orcid.org/0000-0003-3203-2106
-    - text: Google Scholar
-      href: https://scholar.google.com/citations?user=WJqqnIQAAAAJ&hl=es
-    - text: X.com
-      href: https://x.com/saryace
+pagetitle: "Mariana dos Santos Moreno"
+page-layout: custom
+description: "Geographer and PhD student at PUC Chile studying carbon, heat and soil life beneath Santiago."
 ---
 
-Hi! I am an Assistant Professor at [Pontificia Universidad Católica de Chile](https://www.uc.cl/en) and researcher at the Centre for Sustainable Urban Development, [CEDEUS](https://en.cedeus.cl/about-us/the-centre/). My research is focused on soil science, soil physics and soil data analysis, specifically in the urban environment. You can check my last publications in [ORCID](https://orcid.org/0000-0003-3203-2106) and [Google Scholar](https://scholar.google.com/citations?user=WJqqnIQAAAAJ&hl=es). Also, I’m the Editor-in-Chief of the [International Journal of Agriculture and Natural Resources IJANR](https://ojs.uc.cl/index.php/ijanr/index). IJANR is an open-access and public-good basis journal welcoming novelty and high-quality papers 📝
+```{=html}
+<div class="soil-page">
 
-Also, I am developing R packages for the soil science community. [{infiltrodiscR}](https://github.com/cran/infiltrodiscR) for infiltration analysis is available on CRAN and [{ggsoiltexture}](https://github.com/Saryace/ggsoiltexture) for plotting soil texture is under development.
+  <!-- ============ HERO: the surface ============ -->
+  <header class="hero" id="top">
+    <canvas id="soil-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow">Geographer and PhD student in Santiago, Chile</p>
+      <h1 class="hero-name">
+        <span class="line">Mariana dos Santos Moreno</span>
+      </h1>
+      <p class="hero-lede">
+        I study what happens beneath the city:
+        <span class="rotator" aria-live="polite"
+              data-words="carbon in sealed soils|urban heat islands|soil physics|mites &amp; springtails|anthropogenic soils|the Anthropocene">carbon in sealed soils</span>
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#horizon-a">Dig in</a>
+        <a class="btn btn-ghost" href="mailto:mdsmoreno@estudiante.uc.cl">Get in touch</a>
+      </div>
+    </div>
+    <p class="hero-hint">move your cursor near the springtails and watch them jump</p>
+  </header>
 
-If you want to see what I am doing lately, you can check my [Github account](https://github.com/Saryace) and the [me now](https://saryace.github.io/now) section!
+  <!-- depth gauge (fixed, updates on scroll) -->
+  <aside class="depth-gauge" aria-hidden="true">
+    <div class="gauge-track"><div class="gauge-fill"></div></div>
+    <div class="gauge-readout"><span class="gauge-cm">0</span> cm</div>
+    <div class="gauge-horizon">surface</div>
+  </aside>
+
+  <!-- ============ O horizon: about ============ -->
+  <section class="horizon h-o" id="horizon-o" data-horizon="O" data-depth="0">
+    <div class="horizon-label"><span>O</span><small>organic layer<br>0–10 cm</small></div>
+    <div class="horizon-body reveal">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="portrait">
+          <img src="img/me.jpg" alt="Portrait of Mariana dos Santos Moreno"
+               onerror="this.parentElement.classList.add('no-img')">
+          <span class="portrait-fallback">MM</span>
+        </div>
+        <div>
+          <p class="big">
+            I'm a Brazilian geographer who has been digging into
+            <strong>anthropogenic soils</strong> since my undergraduate years at UNESP.
+          </p>
+          <p>
+            Today I'm a PhD student in the <em>Doctorado en Ciencias de la Agricultura
+            y la Naturaleza</em> at Pontificia Universidad Católica de Chile and a thesis
+            student at <a href="https://www.cedeus.cl/" target="_blank" rel="noopener">CEDEUS</a>,
+            the Centre for Sustainable Urban Development, advised by
+            <a href="https://saryace.github.io/" target="_blank" rel="noopener">Sara Acevedo</a>.
+          </p>
+          <p>
+            My thesis asks how <strong>thermal microclimate</strong> (urban heat islands)
+            and <strong>soil physical properties</strong> shape <strong>carbon dynamics</strong>
+            in the urban soils of Santiago.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ A horizon: research ============ -->
+  <section class="horizon h-a" id="horizon-a" data-horizon="A" data-depth="10">
+    <div class="horizon-label"><span>A</span><small>topsoil<br>10–40 cm</small></div>
+    <div class="horizon-body">
+      <h2 class="reveal">Research</h2>
+      <div class="cards">
+        <article class="card reveal" style="--d:0">
+          <h3>Carbon under the pavement</h3>
+          <p>How much carbon do sealed soils keep compared with open ones? A pilot study comparing paved and unpaved urban soils in Santiago.</p>
+        </article>
+        <article class="card reveal" style="--d:1">
+          <h3>Urban heat islands</h3>
+          <p>Thermal microclimate as a driver of soil processes: does a hotter city change how urban soils store and release carbon?</p>
+        </article>
+        <article class="card reveal" style="--d:2">
+          <h3>Soil physics</h3>
+          <p>Texture, structure, density and water: the physical properties that set the stage for everything living in the soil.</p>
+        </article>
+        <article class="card reveal" style="--d:3">
+          <h3>Soil fauna</h3>
+          <p>Mites and springtails as indicators of soil health: from toxicity tests with <em>Oppia nitens</em> to homemade Berlese funnels on campus.</p>
+        </article>
+        <article class="card reveal" style="--d:4">
+          <h3>Anthropogenic soils</h3>
+          <p>Soils made by people: potentially toxic metals in Antropossolos and what they tell us about land use history.</p>
+        </article>
+        <article class="card reveal" style="--d:5">
+          <h3>The Anthropocene</h3>
+          <p>Soils as archives of human impact, and a way of thinking about cities as geological agents.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ B horizon: trajectory ============ -->
+  <section class="horizon h-b" id="horizon-b" data-horizon="B" data-depth="40">
+    <div class="horizon-label"><span>B</span><small>subsoil<br>40–100 cm</small></div>
+    <div class="horizon-body">
+      <h2 class="reveal">Trajectory</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">2026 to present</span>
+          <h3>PhD, Ciencias de la Agricultura y la Naturaleza</h3>
+          <p>Pontificia Universidad Católica de Chile, thesis student at CEDEUS</p>
+        </li>
+        <li class="reveal">
+          <span class="when">2026</span>
+          <h3>MSc in Geography <span class="tag">FAPESP</span></h3>
+          <p>UNESP Presidente Prudente. Dissertation on potentially toxic metals in Antropossolos of the APA do Timburi (SP), with implications for the Anthropocene</p>
+        </li>
+        <li class="reveal">
+          <span class="when">2025</span>
+          <h3>Research stay, UC Davis <span class="tag">BEPE-FAPESP</span></h3>
+          <p>Prof. Olukayode Jegede's lab, soil toxicity tests with the oribatid mite <em>Oppia nitens</em></p>
+        </li>
+        <li class="reveal">
+          <span class="when">before</span>
+          <h3>BSc in Geography</h3>
+          <p>UNESP, Brazil, where the anthropogenic soils began</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Bt / code ============ -->
+  <section class="horizon h-bt" id="horizon-bt" data-horizon="Bt" data-depth="100">
+    <div class="horizon-label"><span>Bt</span><small>clay accumulation<br>100–140 cm</small></div>
+    <div class="horizon-body">
+      <h2 class="reveal">Code &amp; data</h2>
+      <a class="repo reveal" href="https://github.com/runaweay/cos_suelos_urbanos_santiago" target="_blank" rel="noopener">
+        <span class="repo-name">cos_suelos_urbanos_santiago</span>
+        <span class="repo-desc">Soil organic carbon in Santiago's urban soils, made with Quarto and R</span>
+      </a>
+      <a class="repo reveal" href="https://github.com/runaweay" target="_blank" rel="noopener">
+        <span class="repo-name">github.com/runaweay</span>
+        <span class="repo-desc">All my repositories</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ C horizon: contact ============ -->
+  <section class="horizon h-c" id="horizon-c" data-horizon="C" data-depth="140">
+    <div class="horizon-label"><span>C</span><small>parent material<br>140+ cm</small></div>
+    <div class="horizon-body reveal">
+      <h2>Let's talk soil</h2>
+      <p class="big">Collaborations, fieldwork, talks about the Anthropocene, or just a good soil pit: write to me.</p>
+      <a class="mail" href="mailto:mdsmoreno@estudiante.uc.cl">mdsmoreno@estudiante.uc.cl</a>
+      <ul class="links">
+        <li><a href="https://github.com/runaweay" target="_blank" rel="noopener">GitHub</a></li>
+        <!-- Fill in your own links and remove the comment marks:
+        <li><a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="http://lattes.cnpq.br/0000000000000000" target="_blank" rel="noopener">Lattes</a></li>
+        <li><a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/XXXX" target="_blank" rel="noopener">LinkedIn</a></li>
+        -->
+        <li><a href="now.html">What I'm doing now</a></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+<script src="assets/soil.js"></script>
+```

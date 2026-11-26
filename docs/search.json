@@ -1,9 +1,9 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Mariana Moreno",
+    "objectID": "now.html",
+    "href": "now.html",
+    "title": "Now",
     "section": "",
-    "text": "Hi! I am an Assistant Professor at Pontificia Universidad Católica de Chile and researcher at the Centre for Sustainable Urban Development, CEDEUS. My research is focused on soil science, soil physics and soil data analysis, specifically in the urban environment. You can check my last publications in ORCID and Google Scholar. Also, I’m the Editor-in-Chief of the International Journal of Agriculture and Natural Resources IJANR. IJANR is an open-access and public-good basis journal welcoming novelty and high-quality papers 📝\nAlso, I am developing R packages for the soil science community. {infiltrodiscR} for infiltration analysis is available on CRAN and {ggsoiltexture} for plotting soil texture is under development.\nIf you want to see what I am doing lately, you can check my Github account and the me now section!"
+    "text": "Finishing my first year of the PhD at PUC Chile, and getting ready for my qualifying exam next semester.\nSampling soil mesofauna with homemade Berlese funnels, and planning a survey of green areas at Campus San Joaquín.\nTeaching: a guest lecture on soil fauna and soil recovery practices in an undergraduate course on soil conservation and carbon management.\nApplying to the 3rd Chile-Germany Academic Forum (Santiago, April 2027), working group on urban ecosystem monitoring.\nLearning data visualization with R and Quarto, which is how this site was built.\n\n\nThis is a now page: what I’m focused on at this point in my life."
   }
 ]
