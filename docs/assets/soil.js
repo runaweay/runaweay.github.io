@@ -19,7 +19,7 @@
     let running = true;
 
     const rand = (a, b) => a + Math.random() * (b - a);
-    const GRAIN_COLORS = ["#6b4a33", "#8a5f3f", "#a77a52", "#4a3324", "#c49a6c", "#5c4030"];
+    const GRAIN_COLORS = ["#8a6448", "#a57a56", "#c49a6c", "#7a5840", "#d8b48a", "#9b7354"];
 
     function resize() {
       const r = canvas.getBoundingClientRect();
@@ -123,14 +123,14 @@
       ctx.save();
       ctx.translate(m.x, m.y); ctx.rotate(m.a);
       const s = m.size, w = Math.sin(t * .012 + m.phase);
-      ctx.strokeStyle = "rgba(60, 30, 20, .9)"; ctx.lineWidth = .9;
+      ctx.strokeStyle = "rgba(70, 40, 28, .9)"; ctx.lineWidth = .9;
       for (let i = 0; i < 4; i++) {
         const off = (i - 1.5) * s * .42, sw = (i % 2 ? w : -w) * s * .25;
         ctx.beginPath(); ctx.moveTo(off, 0); ctx.lineTo(off + sw, -s * 1.25); ctx.stroke();
         ctx.beginPath(); ctx.moveTo(off, 0); ctx.lineTo(off - sw, s * 1.25); ctx.stroke();
       }
       const grd = ctx.createRadialGradient(-s * .3, -s * .3, 1, 0, 0, s);
-      grd.addColorStop(0, "#c0703f"); grd.addColorStop(1, "#5a2414");
+      grd.addColorStop(0, "#d08a58"); grd.addColorStop(1, "#7a3a20");
       ctx.beginPath(); ctx.ellipse(0, 0, s, s * .82, 0, 0, Math.PI * 2);
       ctx.fillStyle = grd; ctx.fill();
       ctx.beginPath(); ctx.ellipse(s * .95, 0, s * .35, s * .3, 0, 0, Math.PI * 2);

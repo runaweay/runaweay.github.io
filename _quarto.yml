@@ -3,30 +3,30 @@ project:
   output-dir: docs
   resources:
     - assets/
-    - img/
+    - img/foto-perfil-2.jpg
 
 website:
-  title: "Mariana Moreno"
+  title: "mariana moreno"
   favicon: assets/favicon.svg
   navbar:
-    background: "#140e0b"
+    background: "#5a4232"
     foreground: "#efe3cf"
     left:
-      - text: "Home"
+      - text: "home"
         href: index.qmd
-      - text: "Now"
+      - text: "now"
         href: now.qmd
     right:
       - icon: github
         href: https://github.com/runaweay
-        aria-label: GitHub
+        aria-label: github
       - icon: envelope
         href: mailto:mdsmoreno@estudiante.uc.cl
-        aria-label: Email
+        aria-label: email
   page-footer:
-    left: "© 2026 Mariana dos Santos Moreno"
-    right: "Built with [Quarto](https://quarto.org) in Santiago, Chile"
-    background: "#140e0b"
+    left: "© 2026 mariana dos santos moreno"
+    right: "built with [quarto](https://quarto.org) in santiago, chile"
+    background: "#d8c2a0"
 
 format:
   html:

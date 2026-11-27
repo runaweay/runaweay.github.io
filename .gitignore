@@ -6,3 +6,10 @@
 /.quarto/
 **/*.quarto_ipynb
 .DS_Store
+
+# original photo (HEIC with metadata) and working files: keep out of the repo
+me.jpg
+img/me.jpg
+img/foto-perfil.jpg
+docs/img/me.jpg
+Claude outputs/

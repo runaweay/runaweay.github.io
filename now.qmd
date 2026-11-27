@@ -1,16 +1,15 @@
 ---
-title: "Now"
-subtitle: "What I'm working on (updated November 2026)"
+title: "now"
+subtitle: "what i'm working on (updated november 2026)"
+body-classes: now-page
 ---
 
 ::: {.now-list}
 
-- **Finishing my first year of the PhD** at PUC Chile, and getting ready for my qualifying exam next semester.
-- **Sampling soil mesofauna** with homemade Berlese funnels, and planning a survey of green areas at Campus San Joaquín.
-- **Teaching:** a guest lecture on soil fauna and soil recovery practices in an undergraduate course on soil conservation and carbon management.
-- **Applying** to the 3rd Chile-Germany Academic Forum (Santiago, April 2027), working group on urban ecosystem monitoring.
-- **Learning** data visualization with R and Quarto, which is how this site was built.
+- finishing my first year of the PhD at PUC chile, and getting ready for my qualifying exam next semester.
+- sampling soil mesofauna with homemade berlese funnels, and planning a survey of green areas at campus san joaquín.
+- learning data visualization with R and quarto, which is how this site was built.
 
 :::
 
-*This is a [now page](https://nownownow.com/about): what I'm focused on at this point in my life.*
+*this is a [now page](https://nownownow.com/about): what i'm focused on at this point in my life.*
