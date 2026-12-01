@@ -1,7 +1,6 @@
 ---
 title: "now"
 subtitle: "what i'm working on (updated november 2026)"
-body-classes: now-page
 ---
 
 ::: {.now-list}

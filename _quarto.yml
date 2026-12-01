@@ -9,8 +9,8 @@ website:
   title: "mariana moreno"
   favicon: assets/favicon.svg
   navbar:
-    background: "#5a4232"
-    foreground: "#efe3cf"
+    background: "#ffffff"
+    foreground: "#2a2420"
     left:
       - text: "home"
         href: index.qmd
@@ -26,11 +26,11 @@ website:
   page-footer:
     left: "© 2026 mariana dos santos moreno"
     right: "built with [quarto](https://quarto.org) in santiago, chile"
-    background: "#d8c2a0"
+    background: "#ffffff"
 
 format:
   html:
-    theme: darkly
+    theme: cosmo
     css: assets/styles.css
     toc: false
     smooth-scroll: true
