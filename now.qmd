@@ -8,15 +8,15 @@ toc-location: left
 
 ## 📚 research {#research .hz-section data-hz="O" data-depth="0–10 cm"}
 
-i'm a thesis student in the FONDECYT project called **how do urban microclimates and soil physical properties influence soil organic carbon (SOC) dynamics across different urban landscapes?**, led by [prof. dr. sara Acevedo](https://saryace.github.io/) at [CEDEUS](https://www.cedeus.cl/). we investigate how land cover, management and the urban heat island shape soil carbon, CO~2~ emissions and soil physical properties in the green areas of santiago. my first piece of it is a pilot study comparing carbon in sealed (paved) and unsealed urban soils.
+i'm a thesis student in the FONDECYT project called **how do urban microclimates and soil physical properties influence soil organic carbon (SOC) dynamics across different urban landscapes?**, led by [dr. sara acevedo](https://saryace.github.io/) at [CEDEUS](https://www.cedeus.cl/). we investigate how land cover, management and the urban heat island shape soil carbon, CO~2~ emissions and soil physical properties in the green areas of santiago. my first piece of it is a pilot study comparing carbon in sealed (paved) and unsealed urban soils.
 
 since 2026 i'm also a collaborator in *suelo esponja*, a CORFO (corporación de fomento de la producción) project to build a technical framework for regenerating urban soils in the metropolitan region, combining applied microbiology, infiltration measurements and soil carbon.
 
-before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by [Curcio, Lima & Giarola, 2004](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/311308)) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
+before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by [curcio, lima & giarola, 2004](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/311308)) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
 
-- **MSc (2023-2026, FAPESP):** [potentially toxic metals (As, Cd, Cu, Cr, Pb) in soils under conventional sweet potato farming](https://bv.fapesp.br/pt/bolsas/219697/antropossolos-contaminados-por-metais-potencialmente-toxicos-na-area-de-protecao-ambiental-do-timbur/), and what they mean for the classification of antropossolos.
-- **research stay at UC davis (2025, BEPE-FAPESP):** six months at prof. dr. olukayode jegede's lab, [testing the toxicity of those soils with the oribatid mite *oppia nitens*](https://bv.fapesp.br/pt/bolsas/223014/solos-do-antropoceno-a-contribuicao-da-toxicologia-ambiental-para-a-proposta-de-uma-nova-subordem-do/), and sampling soil mesofauna in california vineyards.
-- **undergraduate research (2021–2022, FAPESP):** [classifying antropossolos in an area degraded by gully erosion](https://bv.fapesp.br/pt/bolsas/197224/classificacao-de-antropossolos-e-recuperacao-de-areas-degradadas-por-erosao-acelerada-no-contexto-do/), and installing bamboo palisades as a low-cost bioengineering technique to hold the sediments.
+- **MSc (2023-2026, FAPESP):** [potentially toxic metals (As, Cd, Cu, Cr, Pb) in soils under conventional sweet potato farming](https://bv.fapesp.br/pt/bolsas/219697/antropossolos-contaminados-por-metais-potencialmente-toxicos-na-area-de-protecao-ambiental-do-timbur/), and what they mean for the classification of antropossolos. [advisor: dr. joão osvaldo rodrigues nunes](https://scholar.google.com/citations?user=HHLwjYwAAAAJ&hl=pt-BR).
+- **research stay at UC davis (2025, BEPE-FAPESP):** six months at dr. olukayode jegede's lab, [testing the toxicity of those soils with the oribatid mite *oppia nitens*](https://bv.fapesp.br/pt/bolsas/223014/solos-do-antropoceno-a-contribuicao-da-toxicologia-ambiental-para-a-proposta-de-uma-nova-subordem-do/), and sampling soil mesofauna in california vineyards. [advisor: dr. olukayode jegede](https://scholar.google.com/citations?user=yYLTJvsAAAAJ&hl=pt-BR&oi=ao).
+- **undergraduate research (2021–2022, FAPESP):** [classifying antropossolos in an area degraded by gully erosion](https://bv.fapesp.br/pt/bolsas/197224/classificacao-de-antropossolos-e-recuperacao-de-areas-degradadas-por-erosao-acelerada-no-contexto-do/), and installing bamboo palisades as a low-cost bioengineering technique to hold the sediments. [advisor: dr. maria cristina perusi](https://scholar.google.com/citations?user=INeyikoAAAAJ&hl=pt-BR&oi=ao).
 
 ::: {layout-ncol=3}
 ![sampling vineyards in california (2025)](img/now/sampling-vines-california_2025.jpg)
@@ -34,7 +34,7 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 
 ## 👩🏻‍🏫 teaching {#teaching .hz-section data-hz="A" data-depth="10–30 cm"}
 
-- **teaching assistant, conservación del suelo y gestión del carbono** (PUC chile, 2026): helping [sara acevedo](https://saryace.github.io/) review the undergraduate research projects. i also gave a class called *¿el suelo es un organismo vivo?* about soil mesofauna, with a lab practice looking at the organisms under the microscope.
+- **teaching assistant, conservación del suelo y gestión del carbono** (PUC chile, 2026): helping [dr. sara acevedo](https://saryace.github.io/) review the undergraduate research projects. i also gave a class called *¿el suelo es un organismo vivo?* about soil mesofauna, with a lab practice looking at the organisms under the microscope.
 - **teaching assistant, geología y ciencias del suelo** (PUC chile, 2026).
 - **workshop *epistemologias da terra: listen and paint with soil*** (UNESP presidente prudente, 2025): with two colleagues from pedagogy and music, we worked with soil from an artistic, non-agricultural perspective.
 - **workshop on soil education and art with "geotinta"** (UNESP marília, 2024): painting with natural soil pigments.
@@ -58,7 +58,7 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 
 ## 🎤 conferences {#conferences .hz-section data-hz="B" data-depth="50–90 cm"}
 
-- **ISMC 2026**, 5th international soil modeling consortium conference, rio de janeiro: *carbon patterns in anthropogenic sealed urban soils: a pilot study*, with sara acevedo and moreen willaredt.
+- **ISMC 2026**, 5th international soil modeling consortium conference, rio de janeiro: *carbon patterns in anthropogenic sealed urban soils: a pilot study*, with dr. sara acevedo and moreen willaredt.
 - **AOAC international pacific section annual meeting 2025**, monterey, california: *assessing ecotoxicological risk in metal contaminated agricultural soils from timburi EPA, são paulo*.
 - **symposium IGCP 732** (2025), *the present and future of the anthropocene in the heart of the amazon*, amapá: *agricultural soils in the anthropocene: edaphic organisms as sentinels of environmental quality*.
 - **XX SBGFA** (2024), joão pessoa: soil education and the SDGs in pedology classes.
