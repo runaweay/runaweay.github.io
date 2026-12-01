@@ -6,7 +6,7 @@ toc-title: "on this page"
 toc-location: left
 ---
 
-## 👩🏽‍💻 research {#research}
+## 👩🏽‍💻 research {#research .hz-section data-hz="O" data-depth="0–10 cm"}
 
 i'm a thesis student in the FONDECYT project *how do urban microclimates and soil physical properties influence soil organic carbon (SOC) dynamics across different urban landscapes?* (nº 11260726), led by [sara acevedo](https://saryace.github.io/) at [CEDEUS](https://www.cedeus.cl/). we look at how land cover, management and the urban heat island shape soil carbon, CO~2~ emissions and soil physical properties in the green areas of santiago. my first piece of it is a pilot study comparing carbon in sealed (paved) and unsealed urban soils.
 
@@ -32,7 +32,7 @@ before santiago, all my research was about anthropogenic soils ("antropossolos")
 ![collecting samples for my undergraduate research (2021)](img/now/sampling-undergraduate_2021.jpg)
 :::
 
-## 👩🏽‍🏫 teaching {#teaching}
+## 👩🏽‍🏫 teaching {#teaching .hz-section data-hz="A" data-depth="10–30 cm"}
 
 - **teaching assistant, conservación del suelo y gestión del carbono** (PUC chile, 2026): helping [sara acevedo](https://saryace.github.io/) review the undergraduate research projects. i also gave a class called *¿el suelo es un organismo vivo?* about soil mesofauna, with a lab practice looking at the organisms under the microscope.
 - **teaching assistant, geología y ciencias del suelo** (PUC chile, 2026).
@@ -48,7 +48,7 @@ before santiago, all my research was about anthropogenic soils ("antropossolos")
 ![preparing soils for painting (2025)](img/now/workshop-geopainting-prudente_2025-2.jpg)
 :::
 
-## 📝 publications {#publications}
+## 📝 publications {#publications .hz-section data-hz="E" data-depth="30–50 cm"}
 
 **published**
 
@@ -65,7 +65,7 @@ before santiago, all my research was about anthropogenic soils ("antropossolos")
 - moreno, M. S.; nunes, J. O. R. same class, different soils: pedological heterogeneity and anthropogenic soil trajectories in southeastern brazil. *international journal of agriculture and natural resources*.
 - moreno, M. S.; díaz pinto, A. M.; yamashiro, A. Y. telluric experiences: listening and painting with soil as pathways to pedological awareness. *revista da casa da geografia de sobral*.
 
-## 🎤 conferences {#conferences}
+## 🎤 conferences {#conferences .hz-section data-hz="B" data-depth="50–90 cm"}
 
 - **ISMC 2026**, 5th international soil modeling consortium conference, rio de janeiro: *carbon patterns in anthropogenic sealed urban soils: a pilot study*, with sara acevedo and moreen willaredt.
 - **AOAC international pacific section annual meeting 2025**, monterey, california: *assessing ecotoxicological risk in metal contaminated agricultural soils from timburi EPA, são paulo*.
@@ -81,19 +81,19 @@ before santiago, all my research was about anthropogenic soils ("antropossolos")
 ![SBGFA, rio de janeiro (2022)](img/now/sbgfa-rio_2022.jpg)
 :::
 
-## 🏅 awards {#awards}
+## 🏅 awards {#awards .hz-section data-hz="Bt" data-depth="90–120 cm"}
 
 - **26º prêmio CREA-SP de formação profissional** (2023): best academic performance among the 2022 geography graduates at UNESP ourinhos.
 - **best undergraduate paper**, XIX SBGFA (2022).
 - **nominated** to the UNESP young researchers award (2022).
 
-## 📦 R and code {#code}
+## 📦 R and code {#code .hz-section data-hz="C" data-depth="120–160 cm"}
 
 i'm learning R to handle the data from my PhD (and to build this site).
 
 - [cos_suelos_urbanos_santiago](https://github.com/runaweay/cos_suelos_urbanos_santiago): soil organic carbon in santiago's urban soils, made with quarto and R.
 - [runaweay.github.io](https://github.com/runaweay/runaweay.github.io): the code of this website.
 
-## 🚲 hobbies {#hobbies}
+## 🚲 hobbies {#hobbies .hz-section data-hz="R" data-depth="160+ cm"}
 
 outside the soil pit i ride my bike, play the ukulele (and try to learn any new instrument that crosses my path), and take care of my four cats: three in brazil and one here in chile.
