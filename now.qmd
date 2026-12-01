@@ -12,11 +12,11 @@ i'm a thesis student in the FONDECYT project called **how do urban microclimates
 
 since 2026 i'm also a collaborator in *suelo esponja*, a CORFO (corporación de fomento de la producción) project to build a technical framework for regenerating urban soils in the metropolitan region, combining applied microbiology, infiltration measurements and soil carbon.
 
-before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by Curcio, Lima & Giarola, 2004) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
+before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by [Curcio, Lima & Giarola, 2004](https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/311308)) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
 
-- **MSc (2023-2026, FAPESP):** potentially toxic metals (As, Cd, Cu, Cr, Pb) in soils under conventional sweet potato farming, and what they mean for the classification of antropossolos (https://bv.fapesp.br/pt/bolsas/219697/antropossolos-contaminados-por-metais-potencialmente-toxicos-na-area-de-protecao-ambiental-do-timbur/).
-- **research stay at UC davis (2025, BEPE-FAPESP):** six months at prof. dr. olukayode jegede's lab, testing the toxicity of those soils with the oribatid mite *oppia nitens*, and sampling soil mesofauna in california vineyards (https://bv.fapesp.br/pt/bolsas/223014/solos-do-antropoceno-a-contribuicao-da-toxicologia-ambiental-para-a-proposta-de-uma-nova-subordem-do/).
-- **undergraduate research (2021–2022, FAPESP):** classifying antropossolos in an area degraded by gully erosion, and installing bamboo palisades as a low-cost bioengineering technique to hold the sediments (https://bv.fapesp.br/pt/bolsas/197224/classificacao-de-antropossolos-e-recuperacao-de-areas-degradadas-por-erosao-acelerada-no-contexto-do/).
+- **MSc (2023-2026, FAPESP):** [potentially toxic metals (As, Cd, Cu, Cr, Pb) in soils under conventional sweet potato farming](https://bv.fapesp.br/pt/bolsas/219697/antropossolos-contaminados-por-metais-potencialmente-toxicos-na-area-de-protecao-ambiental-do-timbur/), and what they mean for the classification of antropossolos.
+- **research stay at UC davis (2025, BEPE-FAPESP):** six months at prof. dr. olukayode jegede's lab, [testing the toxicity of those soils with the oribatid mite *oppia nitens*](https://bv.fapesp.br/pt/bolsas/223014/solos-do-antropoceno-a-contribuicao-da-toxicologia-ambiental-para-a-proposta-de-uma-nova-subordem-do/), and sampling soil mesofauna in california vineyards.
+- **undergraduate research (2021–2022, FAPESP):** [classifying antropossolos in an area degraded by gully erosion](https://bv.fapesp.br/pt/bolsas/197224/classificacao-de-antropossolos-e-recuperacao-de-areas-degradadas-por-erosao-acelerada-no-contexto-do/), and installing bamboo palisades as a low-cost bioengineering technique to hold the sediments.
 
 ::: {layout-ncol=3}
 ![sampling vineyards in california (2025)](img/now/sampling-vines-california_2025.jpg)
