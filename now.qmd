@@ -6,7 +6,7 @@ toc-title: "on this page"
 toc-location: left
 ---
 
-## 👩🏽‍💻 research {#research .hz-section data-hz="O" data-depth="0–10 cm"}
+## 📚 research {#research .hz-section data-hz="O" data-depth="0–10 cm"}
 
 i'm a thesis student in the FONDECYT project called **how do urban microclimates and soil physical properties influence soil organic carbon (SOC) dynamics across different urban landscapes?**, led by [prof. dr. sara Acevedo](https://saryace.github.io/) at [CEDEUS](https://www.cedeus.cl/). we investigate how land cover, management and the urban heat island shape soil carbon, CO~2~ emissions and soil physical properties in the green areas of santiago. my first piece of it is a pilot study comparing carbon in sealed (paved) and unsealed urban soils.
 
@@ -32,7 +32,7 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 ![collecting samples for my undergraduate research (2021)](img/now/sampling-undergraduate_2021.jpg){style="object-position: 50% 8%;"}
 :::
 
-## 👩🏽‍🏫 teaching {#teaching .hz-section data-hz="A" data-depth="10–30 cm"}
+## 👩🏻‍🏫 teaching {#teaching .hz-section data-hz="A" data-depth="10–30 cm"}
 
 - **teaching assistant, conservación del suelo y gestión del carbono** (PUC chile, 2026): helping [sara acevedo](https://saryace.github.io/) review the undergraduate research projects. i also gave a class called *¿el suelo es un organismo vivo?* about soil mesofauna, with a lab practice looking at the organisms under the microscope.
 - **teaching assistant, geología y ciencias del suelo** (PUC chile, 2026).
@@ -72,19 +72,19 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 ![SBGFA, rio de janeiro (2022)](img/now/sbgfa-rio_2022.jpg)
 :::
 
-## 🏅 awards {#awards .hz-section data-hz="Bt" data-depth="90–120 cm"}
+## 🏆 awards {#awards .hz-section data-hz="Bt" data-depth="90–120 cm"}
 
 - **26th CREA-SP professional training award** (2023): best academic performance among the 2022 geography graduates at UNESP ourinhos.
 - **best undergraduate paper**, XIX SBGFA (2022).
 - **nominated** to the UNESP young researchers award (2022).
 
-## 📦 R and code {#code .hz-section data-hz="C" data-depth="120–160 cm"}
+## 💻 R and code {#code .hz-section data-hz="C" data-depth="120–160 cm"}
 
 i'm learning R to handle the data from my PhD (and to build this site).
 
 - [cos_suelos_urbanos_santiago](https://github.com/runaweay/cos_suelos_urbanos_santiago): soil organic carbon in santiago's urban soils, made with quarto and R.
 - [runaweay.github.io](https://github.com/runaweay/runaweay.github.io): the code of this website.
 
-## 🚲 hobbies {#hobbies .hz-section data-hz="R" data-depth="160+ cm"}
+## ❤️ hobbies {#hobbies .hz-section data-hz="R" data-depth="160+ cm"}
 
 outside the soil pit i ride my bike, play the ukulele, and take care of my cats, 3 in brazil and 1 here in chile.
