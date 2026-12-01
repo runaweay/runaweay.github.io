@@ -105,11 +105,20 @@ main.content:has(.cv) { margin: 0 !important; padding: 0 !important; max-width: 
 .entries a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- now page ---------- */
-.now-list ul { list-style: none; padding: 0; }
-.now-list li { padding: .9rem 0; border-top: 1px solid var(--line); line-height: 1.6; }
-.now-list li:first-child { border-top: none; }
 .quarto-title .subtitle { color: var(--muted); font-size: 1rem; }
 .quarto-title h1.title { font-weight: 600; }
+#quarto-document-content h2 { font-size: 1.35rem; font-weight: 600; border-bottom: none; margin-top: 2.6rem; }
+#quarto-document-content li { margin-bottom: .45rem; line-height: 1.6; }
+#quarto-document-content a { border-bottom: none; text-decoration: underline; text-decoration-color: rgba(125, 85, 64, .35); text-underline-offset: 3px; }
+/* photo grids: same-size thumbnails, caption under each */
+.quarto-layout-panel { margin: 1.6rem 0 .6rem; }
+.quarto-layout-panel img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.quarto-layout-panel figcaption, .quarto-layout-panel .figure-caption { font-size: .8rem; color: var(--muted); font-style: normal; margin-top: .4rem; text-align: left; }
+/* table of contents on the side */
+#TOC, nav#TOC { font-size: .9rem; }
+#toc-title, .toc-actions { color: var(--muted); }
+#TOC a, .sidebar nav[role="doc-toc"] a { color: var(--ink); border-bottom: none; }
+#TOC a.active, .sidebar nav[role="doc-toc"] a.active { color: var(--soil); border-left-color: var(--soil) !important; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 700px) {

@@ -1,7 +1,7 @@
 ---
-pagetitle: "mariana moreno"
+pagetitle: "Mariana Moreno"
 page-layout: custom
-description: "geographer and PhD student at PUC chile studying carbon, heat and soil life beneath santiago."
+description: "Geographer and PhD student at PUC Chile studying carbon, heat and soil life beneath Santiago."
 ---
 
 ```{=html}
@@ -11,17 +11,17 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
   <header class="surface" id="top">
     <canvas id="soil-canvas" aria-hidden="true"></canvas>
     <div class="surface-inner">
-      <h1>mariana moreno</h1>
-      <p class="tagline">geographer and PhD student in santiago, chile</p>
+      <h1>Mariana Moreno</h1>
+      <p class="tagline">Geographer and PhD student in Santiago, Chile</p>
       <p class="lede">
-        i study what happens beneath the city:
+        I study what happens beneath the city:
         <span class="rotator" aria-live="polite"
-              data-words="carbon in sealed soils|urban heat islands|soil physics|mites &amp; springtails|anthropogenic soils|the anthropocene">carbon in sealed soils</span>
+              data-words="carbon in sealed soils|urban heat islands|soil physics|mites &amp; springtails|anthropogenic soils|the Anthropocene">carbon in sealed soils</span>
       </p>
       <p class="quick-links">
-        <a href="mailto:mdsmoreno@estudiante.uc.cl">email</a>
-        <a href="https://github.com/runaweay" target="_blank" rel="noopener">github</a>
-        <a href="now.html">now</a>
+        <a href="mailto:mdsmoreno@estudiante.uc.cl">Email</a>
+        <a href="https://github.com/runaweay" target="_blank" rel="noopener">GitHub</a>
+        <a href="now.html">Me now</a>
       </p>
     </div>
   </header>
@@ -32,25 +32,25 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
     <section class="horizon" id="about">
       <div class="hz"><span class="hz-letter">O</span><span class="hz-depth">0–10 cm</span></div>
       <div class="hz-body">
-        <h2>about</h2>
+        <h2>About</h2>
         <div class="about">
-          <img class="portrait" src="img/foto-perfil-2.jpg" alt="portrait of mariana dos santos moreno">
+          <img class="portrait" src="img/profile.jpg" alt="Portrait of Mariana dos Santos Moreno">
           <div>
             <p>
-              i'm a brazilian geographer who has been digging into
+              I'm a Brazilian geographer who has been digging into
               anthropogenic soils since my undergraduate years at UNESP.
             </p>
             <p>
-              today i'm a PhD student in the doctorado en ciencias de la agricultura
-              y la naturaleza at pontificia universidad católica de chile and a thesis
+              Today I'm a PhD student in the Doctorado en Ciencias de la Agricultura
+              y la Naturaleza at Pontificia Universidad Católica de Chile and a thesis
               student at <a href="https://www.cedeus.cl/" target="_blank" rel="noopener">CEDEUS</a>,
-              the centre for sustainable urban development, advised by
-              <a href="https://saryace.github.io/" target="_blank" rel="noopener">sara acevedo</a>.
+              the Centre for Sustainable Urban Development, advised by
+              <a href="https://saryace.github.io/" target="_blank" rel="noopener">Sara Acevedo</a>.
             </p>
             <p>
-              my thesis asks how thermal microclimate (urban heat islands)
+              My thesis asks how thermal microclimate (urban heat islands)
               and soil physical properties shape carbon dynamics
-              in the urban soils of santiago.
+              in the urban soils of Santiago.
             </p>
           </div>
         </div>
@@ -60,14 +60,14 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
     <section class="horizon" id="research">
       <div class="hz"><span class="hz-letter">A</span><span class="hz-depth">10–40 cm</span></div>
       <div class="hz-body">
-        <h2>research</h2>
+        <h2>Research</h2>
         <div class="topics">
-          <div class="topic"><h3>carbon under the pavement</h3><p>how much carbon do sealed soils keep compared with open ones? a pilot study comparing paved and unpaved urban soils in santiago.</p></div>
-          <div class="topic"><h3>urban heat islands</h3><p>thermal microclimate as a driver of soil processes: does a hotter city change how urban soils store and release carbon?</p></div>
-          <div class="topic"><h3>soil physics</h3><p>the physical properties that set the stage for everything living in the soil, such as texture, structure, density and water.</p></div>
-          <div class="topic"><h3>soil fauna</h3><p>mites and springtails as indicators of soil health: from toxicity tests with <em>oppia nitens</em> to homemade berlese funnels on campus.</p></div>
-          <div class="topic"><h3>anthropogenic soils</h3><p>potentially toxic metals in "antropossolos" and what they tell us about land use history.</p></div>
-          <div class="topic"><h3>the anthropocene</h3><p>soils as archives of human impact, and a way of thinking about cities as geological agents.</p></div>
+          <div class="topic"><h3>Carbon under the pavement</h3><p>How much carbon do sealed soils keep compared with open ones? a pilot study comparing paved and unpaved urban soils in Santiago.</p></div>
+          <div class="topic"><h3>Urban heat islands</h3><p>Thermal microclimate as a driver of soil processes: does a hotter city change how urban soils store and release carbon?</p></div>
+          <div class="topic"><h3>Soil physics</h3><p>The physical properties that set the stage for everything living in the soil, such as texture, structure, density and water.</p></div>
+          <div class="topic"><h3>Soil fauna</h3><p>Mites and springtails as indicators of soil health: from toxicity tests with <em>Oppia nitens</em> to homemade Berlese funnels on campus.</p></div>
+          <div class="topic"><h3>Anthropogenic soils</h3><p>Potentially toxic metals in "Antropossolos" and what they tell us about land use history.</p></div>
+          <div class="topic"><h3>The Anthropocene</h3><p>Soils as archives of human impact, and a way of thinking about cities as geological agents.</p></div>
         </div>
       </div>
     </section>
@@ -75,34 +75,34 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
     <section class="horizon" id="trajectory">
       <div class="hz"><span class="hz-letter">B</span><span class="hz-depth">40–100 cm</span></div>
       <div class="hz-body">
-        <h2>education and experience</h2>
+        <h2>Education and experience</h2>
         <ul class="entries">
           <li>
             <span class="date">2026–present</span>
             <div>
-              <strong>PhD, ciencias de la agricultura y la naturaleza</strong>
-              <span>pontificia universidad católica de chile. thesis student at CEDEUS</span>
+              <strong>PhD, Ciencias de la Agricultura y la Naturaleza</strong>
+              <span>Pontificia Universidad Católica de Chile. Thesis student at CEDEUS</span>
             </div>
           </li>
           <li>
             <span class="date">2026</span>
             <div>
-              <strong>MSc in geography</strong>
-              <span>UNESP presidente prudente, FAPESP scholarship. dissertation on potentially toxic metals in antropossolos of the APA do timburi, with implications for the anthropocene</span>
+              <strong>MSc in Geography</strong>
+              <span>UNESP Presidente Prudente, FAPESP scholarship. Dissertation on potentially toxic metals in Antropossolos of the APA do Timburi, with implications for the Anthropocene</span>
             </div>
           </li>
           <li>
             <span class="date">2025</span>
             <div>
-              <strong>research stay, UC davis</strong>
-              <span>BEPE-FAPESP. prof. olukayode jegede's lab, soil toxicity tests with the oribatid mite <em>oppia nitens</em></span>
+              <strong>Research stay, UC Davis</strong>
+              <span>BEPE-FAPESP. Prof. Olukayode Jegede's lab, soil toxicity tests with the oribatid mite <em>Oppia nitens</em></span>
             </div>
           </li>
           <li>
-            <span class="date">before</span>
+            <span class="date">2022–2023</span>
             <div>
-              <strong>BSc in geography</strong>
-              <span>UNESP, brazil, where the anthropogenic soils began</span>
+              <strong>BSc and teaching degree in Geography</strong>
+              <span>UNESP Ourinhos, Brazil, where the anthropogenic soils began</span>
             </div>
           </li>
         </ul>
@@ -112,18 +112,18 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
     <section class="horizon" id="code">
       <div class="hz"><span class="hz-letter">Bt</span><span class="hz-depth">100–140 cm</span></div>
       <div class="hz-body">
-        <h2>code and data</h2>
+        <h2>Code and data</h2>
         <ul class="entries plain">
           <li>
             <div>
               <a href="https://github.com/runaweay/cos_suelos_urbanos_santiago" target="_blank" rel="noopener"><strong>cos_suelos_urbanos_santiago</strong></a>
-              <span>soil organic carbon in santiago's urban soils, made with quarto and R</span>
+              <span>Soil organic carbon in Santiago's urban soils, made with Quarto and R</span>
             </div>
           </li>
           <li>
             <div>
               <a href="https://github.com/runaweay" target="_blank" rel="noopener"><strong>github.com/runaweay</strong></a>
-              <span>all my repositories</span>
+              <span>All my repositories</span>
             </div>
           </li>
         </ul>
@@ -133,17 +133,17 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
     <section class="horizon" id="contact">
       <div class="hz"><span class="hz-letter">C</span><span class="hz-depth">140+ cm</span></div>
       <div class="hz-body">
-        <h2>contact</h2>
-        <p>write to me for collaborations, fieldwork, talks about the anthropocene, or just a good soil pit.</p>
+        <h2>Contact</h2>
+        <p>Write to me for collaborations, fieldwork, talks about the Anthropocene, or just a good soil pit.</p>
         <p><a href="mailto:mdsmoreno@estudiante.uc.cl">mdsmoreno@estudiante.uc.cl</a></p>
         <p class="quick-links">
-          <a href="https://github.com/runaweay" target="_blank" rel="noopener">github</a>
+          <a href="https://github.com/runaweay" target="_blank" rel="noopener">GitHub</a>
+          <a href="http://lattes.cnpq.br/2852411981656480" target="_blank" rel="noopener">Lattes</a>
           <!-- fill in your own links and remove the comment marks:
-          <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">orcid</a>
-          <a href="http://lattes.cnpq.br/0000000000000000" target="_blank" rel="noopener">lattes</a>
-          <a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">google scholar</a>
+          <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Google Scholar</a>
           -->
-          <a href="now.html">what i'm doing now</a>
+          <a href="now.html">Me now</a>
         </p>
       </div>
     </section>
