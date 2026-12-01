@@ -44,6 +44,6 @@ Photos go in `img/` (or `img/now/` for the "me now" page). Use `.jpg` files of a
 
 ## 🙌 Credits
 
-- Structure first adapted from the course *Visualización de Datos Medioambientales con R* (PUC chile) and from [Sara Acevedo](https://saryace.github.io/)'s website;
+- Structure first adapted from the course *Visualización de Datos Medioambientales con R* (PUC Chile) and from [Sara Acevedo](https://saryace.github.io/)'s website;
 - Design and animations made with the help of Claude (Anthropic);
 - Photos and texts © Mariana dos Santos Moreno. Please don't reuse them without asking.
