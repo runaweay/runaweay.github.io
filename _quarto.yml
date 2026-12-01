@@ -3,7 +3,7 @@ project:
   output-dir: docs
   resources:
     - assets/
-    - img/profile.jpg
+    - img/profile-pb.jpg
     - img/now/
 
 website:
