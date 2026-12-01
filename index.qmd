@@ -20,8 +20,7 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
       </p>
       <p class="quick-links">
         <a href="mailto:mdsmoreno@estudiante.uc.cl">email</a>
-        <a href="https://github.com/runaweay" target="_blank" rel="noopener">github</a>
-        <a href="now.html">now</a>
+        <a href="now.html">me now</a>
       </p>
     </div>
   </header>
@@ -109,35 +108,13 @@ description: "geographer and PhD student at PUC chile studying carbon, heat and 
       </div>
     </section>
 
-    <section class="horizon" id="code">
-      <div class="hz"><span class="hz-letter">Bt</span><span class="hz-depth">100–140 cm</span></div>
-      <div class="hz-body">
-        <h2>code and data</h2>
-        <ul class="entries plain">
-          <li>
-            <div>
-              <a href="https://github.com/runaweay/cos_suelos_urbanos_santiago" target="_blank" rel="noopener"><strong>cos_suelos_urbanos_santiago</strong></a>
-              <span>soil organic carbon in santiago's urban soils, made with quarto and R</span>
-            </div>
-          </li>
-          <li>
-            <div>
-              <a href="https://github.com/runaweay" target="_blank" rel="noopener"><strong>github.com/runaweay</strong></a>
-              <span>all my repositories</span>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
     <section class="horizon" id="contact">
-      <div class="hz"><span class="hz-letter">C</span><span class="hz-depth">140+ cm</span></div>
+      <div class="hz"><span class="hz-letter">C</span><span class="hz-depth">100+ cm</span></div>
       <div class="hz-body">
         <h2>contact</h2>
         <p>write to me for collaborations, fieldwork, talks about the anthropocene, or just a good soil pit.</p>
         <p><a href="mailto:mdsmoreno@estudiante.uc.cl">mdsmoreno@estudiante.uc.cl</a></p>
         <p class="quick-links">
-          <a href="https://github.com/runaweay" target="_blank" rel="noopener">github</a>
           <a href="http://lattes.cnpq.br/2852411981656480" target="_blank" rel="noopener">lattes</a>
           <!-- fill in your own links and remove the comment marks:
           <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">orcid</a>

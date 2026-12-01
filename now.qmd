@@ -10,9 +10,9 @@ toc-location: left
 
 i'm a thesis student in the FONDECYT project called **how do urban microclimates and soil physical properties influence soil organic carbon (SOC) dynamics across different urban landscapes?**, led by [prof. dr. sara Acevedo](https://saryace.github.io/) at [CEDEUS](https://www.cedeus.cl/). we investigate how land cover, management and the urban heat island shape soil carbon, CO~2~ emissions and soil physical properties in the green areas of santiago. my first piece of it is a pilot study comparing carbon in sealed (paved) and unsealed urban soils.
 
-since 2026 i'm also a colaborator in *suelo esponja*, a CORFO (corporación de fomento de la producción) project to build a technical framework for regenerating urban soils in the metropolitan region, combining applied microbiology, infiltration measurements and soil carbon.
+since 2026 i'm also a collaborator in *suelo esponja*, a CORFO (corporación de fomento de la producción) project to build a technical framework for regenerating urban soils in the metropolitan region, combining applied microbiology, infiltration measurements and soil carbon.
 
-before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by Curcio, Lina & Giarola, 2004) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
+before santiago, all my research was about anthropogenic soils (the so-called "antropossolos", proposed by Curcio, Lima & Giarola, 2004) in the timburi environmental protection area (EPA), in presidente prudente, southeastern brazil:
 
 - **MSc (2023-2026, FAPESP):** potentially toxic metals (As, Cd, Cu, Cr, Pb) in soils under conventional sweet potato farming, and what they mean for the classification of antropossolos (https://bv.fapesp.br/pt/bolsas/219697/antropossolos-contaminados-por-metais-potencialmente-toxicos-na-area-de-protecao-ambiental-do-timbur/).
 - **research stay at UC davis (2025, BEPE-FAPESP):** six months at prof. dr. olukayode jegede's lab, testing the toxicity of those soils with the oribatid mite *oppia nitens*, and sampling soil mesofauna in california vineyards (https://bv.fapesp.br/pt/bolsas/223014/solos-do-antropoceno-a-contribuicao-da-toxicologia-ambiental-para-a-proposta-de-uma-nova-subordem-do/).
@@ -21,7 +21,7 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 ::: {layout-ncol=3}
 ![sampling vineyards in california (2025)](img/now/sampling-vines-california_2025.jpg)
 
-![looking for collembola under the microscope, UC davis (2025)](img/now/collembola-microscope-california_2025.jpg)
+![looking for collembola under the microscope, UC davis (2025)](img/now/collembola-microscope-california_2025.jpg){style="object-position: 50% 18%;"}
 
 ![oribatid mites on test soil (2025)](img/now/mites-lab-california_2025.jpg)
 
@@ -29,7 +29,7 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 
 ![undisturbed samples for bulk density, ourinhos (2021)](img/now/sampling-soilbd-ourinhos_2021.jpg)
 
-![collecting samples for my undergraduate research (2021)](img/now/sampling-undergraduate_2021.jpg)
+![collecting samples for my undergraduate research (2021)](img/now/sampling-undergraduate_2021.jpg){style="object-position: 50% 8%;"}
 :::
 
 ## 👩🏽‍🏫 teaching {#teaching .hz-section data-hz="A" data-depth="10–30 cm"}
@@ -50,9 +50,9 @@ before santiago, all my research was about anthropogenic soils (the so-called "a
 
 ## 📝 publications {#publications .hz-section data-hz="E" data-depth="30–50 cm"}
 
-- moreno, M. S.; perusi, M. C. (2024). soil education as a contribution to the debate on SDGs in the discipline of pedology, geography course at FCT/UNESP, presidente prudente campus. *geopauta*, 8(1). [doi](https://doi.org/10.22481/rg.v8.e2024.e15592.pt)
-- nunes, J. O. R.; perusi, M. C.; fushimi, M.; moreno, M. S.; thomazini, L. S. (2023). estabilização de erosão hídrica em antropossolos com técnicas de bioengenharia na área de proteção ambiental de uso sustentável do timburi, presidente prudente, SP, brasil. *revista brasileira de geomorfologia*, 24(1). [doi](https://doi.org/10.20502/rbgeomorfologia.v24i00.2325)
-- moreno, M. S.; perusi, M. C.; nunes, J. O. R.; thomazini, L. S. (2023). classificação de um perfil de antropossolo no contexto do antropoceno: estudo de caso em área de erosão acelerada na APA do timburi, presidente prudente (SP). *estudos geográficos*, 20(3), 180–200. [doi](https://doi.org/10.5016/estgeo.v20i3.16730)
+- moreno, M. S.; perusi, M. C. (2024). soil education as a contribution to the debate on SDGs in the discipline of pedology, geography course at FCT/UNESP, presidente prudente campus. *geopauta*, 8, e15592. [doi](https://doi.org/10.22481/rg.v8.e2024.e15592)
+- nunes, J. O. R.; perusi, M. C.; fushimi, M.; moreno, M. S.; thomazini, L. S. (2023). estabilização de erosão hídrica em antropossolos com técnicas de bioengenharia na área de proteção ambiental de uso sustentável do timburi, presidente prudente, SP, brasil. *revista brasileira de geomorfologia*, 24, e2325. [doi](https://doi.org/10.20502/rbgeomorfologia.v24i00.2325)
+- moreno, M. S.; perusi, M. C.; nunes, J. O. R.; thomazini, L. S. (2023). classificação de um perfil de antropossolo no contexto do antropoceno: estudo de caso em área de erosão acelerada na APA do timburi, presidente prudente (SP). *estudos geográficos*, 20(3), 180–199. [pdf](https://www.periodicos.rc.biblioteca.unesp.br/index.php/estgeo/article/download/16730/12696)
 - perusi, M. C.; castro, B. J.; moreno, M. S.; demarchi, J. C. (2023). antropoceno e os desafios da educação em solos. in: *trilhando a educação em solos: diálogos teóricos e práticas pedagógicas*, 8–31. (book chapter)
 
 
